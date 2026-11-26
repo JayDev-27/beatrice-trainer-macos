@@ -1,0 +1,42 @@
+# Caches and Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+venv/
+.venv/
+ENV/
+env/
+.env
+
+# Trainer runtime data: datasets, trained models, per-run files
+beatrice-trainer/data/
+beatrice-trainer/output/
+beatrice-trainer/data_active/
+beatrice-trainer/work/
+beatrice-trainer/.cache/
+beatrice-trainer/__pycache__/
+beatrice-trainer/*.log
+
+# Trainer weights and audio assets, downloaded from Hugging Face
+# (fierce-cats/beatrice-trainer) by start.sh / `python server.py --setup`
+beatrice-trainer/assets/pretrained/
+beatrice-trainer/assets/ir/
+beatrice-trainer/assets/noise/
+beatrice-trainer/assets/test/
+beatrice-trainer/assets/images/
+
+# Generated archives and temp folders
+temp_clone/
+beatrice_dataset.zip
+paraphernalia_*.zip
+
+# Logs
+*.log
+trainer_stdout.log
+training.log
+
+# System files
+.DS_Store
+Thumbs.db
